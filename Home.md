@@ -4,5 +4,5 @@ Welcome to the 2143-OOP-Tamang wiki!
 
 |   #   | DEFINITION TOPIC | Description |
 | :---: | ----------- | ---------------------- |
-|   1.  |   [ABSTRACTION](https://github.com/PRATMG/Assignments/tree/main/02-A03)|
+|   1.  |   [ABSTRACTION](https://github.com/PRATMG/2143-OOP-Tamang/wiki/DEFINITION-1:-ABSTRACTION)|
 
