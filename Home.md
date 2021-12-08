@@ -5,7 +5,7 @@ Welcome to the 2143-OOP-Tamang wiki!
 |   #   | DEFINITION TOPIC |
 | :---: | ----------- |
 |   1.  |   [ABSTRACTION](https://github.com/PRATMG/2143-OOP-Tamang/wiki/DEFINITION-1:-ABSTRACTION)|
-|   2.  |   [ATTRIBUTES-PROPERTIES](https://github.com/PRATMG/2143-OOP-Tamang/wiki/DEFINATION-2:-ATTRIBUTES-PROPERTIES)|
+|   2.  |   [ATTRIBUTES-PROPERTIES](https://github.com/PRATMG/2143-OOP-Tamang/wiki/DEFINITION-2:-ATTRIBUTES-PROPERTIES)|
 |   3.  |   [CLASS](https://github.com/PRATMG/2143-OOP-Tamang/wiki/DEFINITION-3:-CLASS)|
 |   4.  |   [CLASS-VARIABLES](https://github.com/PRATMG/2143-OOP-Tamang/wiki/DEFINITION-4:-CLASS-VARIABLES)|
 |   5.  |   [COMPOSITION](https://github.com/PRATMG/2143-OOP-Tamang/wiki/DEFINITION-5:-COMPOSITION)|
